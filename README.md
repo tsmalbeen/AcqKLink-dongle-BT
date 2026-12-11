@@ -6,13 +6,13 @@ Acq*Knowledge* over Lab Streaming Layer (LSL).
 
 ## Download
 
-| | |
-|---|---|
-| **Windows app** | [AcqKLink-dongle-BT.exe](https://github.com/tsmalbeen/AcqKLink-dongle-BT/raw/main/download/AcqKLink-dongle-BT.exe) |
-| **User guide (PDF)** | [AcqKLink-dongle-BT-User-Guide.pdf](https://github.com/tsmalbeen/AcqKLink-dongle-BT/raw/main/docs/AcqKLink-dongle-BT-User-Guide.pdf) |
+**[Download AcqKLink-dongle-BT.zip](https://github.com/tsmalbeen/AcqKLink-dongle-BT/raw/main/download/AcqKLink-dongle-BT.zip)**
 
-SHA-256 of the current `AcqKLink-dongle-BT.exe`:
-`df959fb3e6587d0e3461b18490ff0bd2c40d75e5818969c4c823d70e4bbc8609`
+The zip holds one folder with the Windows app (`AcqKLink-dongle-BT.exe`) and
+the user guide (`AcqKLink-dongle-BT-User-Guide.pdf`).
+
+SHA-256 of the current `AcqKLink-dongle-BT.zip`:
+`dacf82ab78d82849e2666763e15135d749ea6c5f2a4676d10d4b8d905c6af1ab`
 
 ## What you need
 
@@ -27,12 +27,13 @@ Windows 11 and on up-to-date Windows 10.
 
 ## Quick start
 
-1. Download and run `AcqKLink-dongle-BT.exe`.
+1. Download the zip, extract it (right-click → **Extract All…**), and run
+   `AcqKLink-dongle-BT.exe` from the extracted folder.
 2. Plug the dongle into a USB port. The app finds it on its own.
 3. Switch a sensor on and click **Add device…** to pair it.
 4. In Acq*Knowledge*, open **Devices → Connected Hardware** and connect the LSL device.
 
-The [user guide](docs/AcqKLink-dongle-BT-User-Guide.pdf) covers naming
+The user guide, in the same folder as the app, covers naming
 channels, publishing the streams, and troubleshooting.
 
 ## First launch on Windows
